@@ -1,0 +1,861 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0d1117;
+  color: #e6edf3;
+}
+
+/* Navbar */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(13, 17, 23, 0.95);
+  border-bottom: 1px solid #30363d;
+  padding: 15px;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+
+nav a {
+  color: #e6edf3;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #00d9ff;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.profile-img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #00d9ff;
+  box-shadow: 0 0 30px rgba(0, 217, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.profile-img:hover {
+  box-shadow: 0 0 50px rgba(0, 217, 255, 0.6);
+  transform: scale(1.05);
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  animation: fadeIn 1s ease;
+}
+
+.hero span {
+  color: #00d9ff;
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 22px;
+}
+
+/* Sections */
+section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.center {
+  text-align: center;
+  line-height: 1.8;
+}
+
+/* About Section */
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  background: rgba(48, 54, 61, 0.5);
+  padding: 30px;
+  border-radius: 15px;
+  margin-top: 30px;
+  text-align: left;
+  border-left: 3px solid #00d9ff;
+}
+
+.contact-info p {
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+.contact-#00d9ff a {
+  color: gold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Education Section */
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.education-card {
+  background: rgba(48, 54, 61, 0.4);
+  padding: 25px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  border: 2px solid #30363d;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.education-card:hover {
+  background: rgba(48, 54, 61, 0.7);
+  border-color: #00d9ff;
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.1);
+}
+
+.edu-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.edu-info h3 {
+  font-size: 18px;
+  color: #00d9ff;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.degree-type {
+  font-size: 13px;
+  color: #8b949e;
+  font-weight: 500;
+  margin: 0;
+}
+
+.date {
+  background: rgba(0, 217, 255, 0.15);
+  color: #00d9ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.institution {
+  color: #c9d1d9;
+  font-size: 14px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.university {
+  color: #8b949e;
+  font-size: 13px;
+  margin: 5px 0 0 0;
+}
+
+.edu-score {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.score-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.2), rgba(0, 217, 255, 0.1));
+  color: #00d9ff;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid rgba(0, 217, 255, 0.3);
+}
+
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.edu-header h3 {
+  font-size: 20px;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.details {
+  color: #8b949e;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* Skills */
+.skills-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.skill-category {
+  margin-bottom: 50px;
+}
+
+.skill-category h3 {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #00d9ff;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.skill {
+  background: rgba(48, 54, 61, 0.4);
+  padding: 20px;
+  text-align: center;
+  border-radius: 15px;
+  transition: background 0.3s ease;
+  font-weight: 600;
+  border: 1px solid #30363d;
+}
+
+.skill:hover {
+  background: rgba(48, 54, 61, 0.8);
+  border-color: #00d9ff;
+}
+
+/* Experience Section */
+.experience-list {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.experience-card {
+  background: rgba(48, 54, 61, 0.4);
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  transition: background 0.3s ease;
+  border-left: 4px solid #00d9ff;
+}
+
+.experience-card:hover {
+  background: rgba(48, 54, 61, 0.7);
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.exp-header h3 {
+  font-size: 20px;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.company {
+  color: #c9d1d9;
+  font-size: 15px;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.exp-details {
+  margin-top: 15px;
+  padding-left: 25px;
+}
+
+.exp-details li {
+  margin: 10px 0;
+  color: #8b949e;
+  line-height: 1.6;
+}
+
+/* Projects */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background: rgba(48, 54, 61, 0.4);
+  padding: 25px;
+  border-radius: 20px;
+  transition: background 0.3s ease;
+  border-top: 3px solid #00d9ff;
+}
+
+.project-card:hover {
+  background: rgba(48, 54, 61, 0.7);
+}
+
+.project-card h3 {
+  color: #00d9ff;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.tech-stack {
+  color: #8b949e;
+  font-size: 13px;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #30363d;
+}
+
+.project-details {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.project-details li {
+  margin: 10px 0;
+  color: #c9d1d9;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Certifications */
+#certifications {
+  background: transparent;
+}
+
+.certifications-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cert-card {
+  background: rgba(48, 54, 61, 0.4);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid #30363d;
+}
+
+.cert-card:hover {
+  border-color: #00d9ff;
+  background: rgba(48, 54, 61, 0.7);
+}
+
+.cert-card h3 {
+  color: #00d9ff;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.cert-card p {
+  color: #8b949e;
+  font-size: 14px;
+}
+
+/* Contact */
+.contact-btns {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.contact-btns a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 30px;
+  background: #00d9ff;
+  color: #0d1117;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 217, 255, 0.3);
+}
+
+.contact-btns a:hover {
+  box-shadow: 0 8px 25px rgba(0, 217, 255, 0.6);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(13, 17, 23, 0.8);
+  border-top: 1px solid #30363d;
+  color: #8b949e;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  section {
+    padding: 60px 20px;
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+  }
+
+  .skill {
+    padding: 15px;
+    font-size: 13px;
+  }
+
+  .projects {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+
+  .certifications-list {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    gap: 15px;
+    font-size: 14px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  section {
+    padding: 50px 15px;
+  }
+
+  .hero {
+    height: 80vh;
+  }
+
+  .profile-img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .education-list {
+    gap: 15px;
+  }
+
+  .education-card {
+    padding: 20px;
+  }
+
+  .edu-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .edu-info h3 {
+    font-size: 16px;
+  }
+
+  .degree-type {
+    font-size: 12px;
+  }
+
+  .date {
+    margin-top: 8px;
+    display: inline-block;
+  }
+
+  .institution {
+    font-size: 13px;
+  }
+
+  .university {
+    font-size: 12px;
+  }
+
+  .score-badge {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .contact-info {
+    padding: 20px;
+  }
+
+  .contact-info p {
+    font-size: 14px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 12px;
+  }
+
+  .skill {
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .skill-category h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .exp-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .exp-header h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .experience-card {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .exp-details {
+    padding-left: 20px;
+  }
+
+  .exp-details li {
+    font-size: 13px;
+    margin: 8px 0;
+  }
+
+  .project-card {
+    padding: 20px;
+  }
+
+  .project-card h3 {
+    font-size: 16px;
+  }
+
+  .tech-stack {
+    font-size: 12px;
+  }
+
+  .project-details li {
+    font-size: 13px;
+  }
+
+  .certifications-list {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+  }
+
+  .cert-card {
+    padding: 20px;
+  }
+
+  .cert-card h3 {
+    font-size: 16px;
+  }
+
+  .cert-card p {
+    font-size: 12px;
+  }
+
+  .contact-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-btns a {
+    margin: 8px 0;
+    padding: 10px 25px;
+    width: 90%;
+    max-width: 300px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav ul {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 11px;
+    padding: 8px;
+  }
+
+  section {
+    padding: 40px 12px;
+    margin: auto;
+  }
+
+  .hero {
+    height: 60vh;
+  }
+
+  .profile-img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .center {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .contact-info {
+    padding: 15px;
+    margin-top: 20px;
+  }
+
+  .contact-info p {
+    font-size: 13px;
+    margin: 8px 0;
+  }
+
+  .education-list {
+    gap: 15px;
+  }
+
+  .education-card {
+    padding: 15px;
+  }
+
+  .edu-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .edu-info h3 {
+    font-size: 14px;
+  }
+
+  .degree-type {
+    font-size: 11px;
+  }
+
+  .date {
+    padding: 4px 10px;
+    font-size: 10px;
+  }
+
+  .institution {
+    font-size: 12px;
+  }
+
+  .university {
+    font-size: 11px;
+    margin-top: 3px;
+  }
+
+  .score-badge {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .skill-category {
+    margin-bottom: 30px;
+  }
+
+  .skill-category h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 10px;
+  }
+
+  .skill {
+    padding: 10px;
+    font-size: 11px;
+  }
+
+  .experience-card {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  .exp-header h3 {
+    font-size: 14px;
+  }
+
+  .company {
+    font-size: 13px;
+  }
+
+  .exp-details {
+    padding-left: 15px;
+  }
+
+  .exp-details li {
+    font-size: 12px;
+    margin: 6px 0;
+  }
+
+  .projects {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .project-card {
+    padding: 15px;
+  }
+
+  .project-card h3 {
+    font-size: 15px;
+  }
+
+  .tech-stack {
+    font-size: 11px;
+  }
+
+  .project-details li {
+    font-size: 12px;
+  }
+
+  .certifications-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cert-card {
+    padding: 15px;
+  }
+
+  .cert-card h3 {
+    font-size: 15px;
+  }
+
+  .cert-card p {
+    font-size: 11px;
+  }
+
+  .contact-btns a {
+    margin: 6px 0;
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+
+  footer {
+    padding: 15px;
+    font-size: 12px;
+  }
+}
